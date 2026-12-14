@@ -1,0 +1,2 @@
+# Keep the installed skill files byte-for-byte across platforms.
+skills/** -text whitespace=cr-at-eol
