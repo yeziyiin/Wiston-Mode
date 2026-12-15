@@ -1,2 +1,8 @@
 # Keep the installed skill files byte-for-byte across platforms.
 skills/** -text whitespace=cr-at-eol
+packs/** -text whitespace=cr-at-eol
+licenses/** -text whitespace=cr-at-eol
+# Preserve the upstream Markdown hard break.
+packs/dingtalk/dingtalk-doc/references/doc/format/doc-jsonml-schema.md whitespace=-blank-at-eol
+# Keep the calendar recipe identical to the upstream file, including its final blank line.
+packs/dingtalk/dingtalk-calendar/references/lite-recipes.md whitespace=cr-at-eol,-blank-at-eof

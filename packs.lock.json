@@ -1,0 +1,73 @@
+{
+  "core": {
+    "architect": "1f25e4756724d1ccbfd8db3ba206fdf2e67b7415e6acb6c626d45060464d1ef1",
+    "automate-me": "df13cd08e6de9bacad1138eb4dc2d6c0bb004b2d3824760e122d4106af35d71e",
+    "handoff": "3358e8d0a45f52acd5045c71a2fe7d5c369743f2b40f085f69f0465527901714",
+    "how": "786ff71d8d43d1e4f9ffc5562e6b28a1426449e0c2eca7b65a47dd4b22137d05",
+    "interrogate": "60f8657424cbfd49353c8792659ec27a51bab8264a57342c1fc154379647eebc",
+    "reflect": "d4d1c31e3be5678b60bd5127877f0e46a215da213225e09fcad9bc943a65b4f8",
+    "show-me-your-work": "452fcea8d971ae864ee613727cda4a9ff4d9644a2556dba758150d7b15d13887",
+    "why": "bb6ba9bbee322a4600a69d52b49a47ba1f93058237de6a637dfc0f471ee752a9",
+    "wiston-mode": "5c32d09e51b59488413d400351f0cb70b2da766b10d9466ff932c5ca75eeac51"
+  },
+  "engineering": {
+    "code-review": "1e9be2b86429320fac3092c94e53fba211bf6484ed66c25d7712db4f19cdaaeb",
+    "codebase-design": "aa9de508a8abd6a985cb8b7293307811d7e41f5d46156b58ea3897549f1bf88a",
+    "design-an-interface": "ff59c1fa8688e65c3047537909d8cbe7e54486924da4f2bc748d4fab471bf5f0",
+    "diagnosing-bugs": "caf52f0c5a8854d58dcf4cbfbe8b768b7e89088117dbb1b6320f498878c518f3",
+    "domain-modeling": "7242c576b563a47a55a9da8db62f12f9d27b13a436738650128438494cc5bc17",
+    "grill-with-docs": "57af6d62e8b0cf53b1eba535ab6a1738b3aabd1a687366ba757c4e7315234ffb",
+    "grilling": "f2a2edef441911b94d378dcea9fe045006659c050b6bf962814003cc04b2e89e",
+    "implement": "a409d2f78efa296ae1f355fafa11286d76ef1b677d12b8aeab08ca7c878715c8",
+    "improve-codebase-architecture": "525766710da45f8d55d779c7cb426955e4e3d3ae19a22e470471fd9948405897",
+    "prototype": "a41351d312ab02500cc99f61fd960be35387c968500a987c3a6421b8ead61428",
+    "qa": "430654eeb0e5a9e884d87a46ec5aa2e86bd0ed41107f7c40b19afafbc5957355",
+    "request-refactor-plan": "cc8f0ad100753200d9407246c3601d140bfd48118ffdfc56e7e1600adf4e0024",
+    "resolving-merge-conflicts": "2b33bfef18c9c772d01727d3419e7d19e555ff741d4a94c1c81e6c80caef69be",
+    "setup-matt-pocock-skills": "5bd17d6eb54c657c0955eb66c66dd23e45a92a359f35becde5ef04ccee5ecdb2",
+    "tdd": "8cac851d288788afa3bff6baf01f903b303734939a4ce753ca832578697e80ac",
+    "to-issues": "444e642cb3e91e4044019d7e14189b24d7c039ba440de7a24ffc24d3d2f31574",
+    "to-prd": "31c33462207924f5be0a5ab94dbc9faa79821b20719e5ae2e2b3d15ee365c228",
+    "triage": "74e403c85908fa775c0e2df4367003bd0dfef685da88eb7df21d401a5abc17d3",
+    "ubiquitous-language": "03b752a4010b493cbd23f18166323456512a72074d9c5ce0bde9dd7491836189"
+  },
+  "integrations": {
+    "hindsight-coding-agent": "2ba8dcf7ee0707e45500d5354c53ff5d4932157404c74cb1353bebe2a5fb70fe",
+    "obsidian-vault": "b0f5982d0b4a8a518eaa56bad22d4bfaf527285a1fa7779b9c3970ed77636708",
+    "teambition": "3d3f18425084e888ad1ab47fbd17d2a9de1e37ca32a27c831f63f6cae5fff5bc"
+  },
+  "dingtalk": {
+    "dingtalk-aicard": "cd1b2ed2801ff8a680ff3e04877e145c5726ead38442589ba20a631ba85e5d4c",
+    "dingtalk-aisearch": "746e2897fe59dd7bce895f27218a4ce829bd70edce9b71da344be25abfb593ef",
+    "dingtalk-aitable": "6dd56c40dfd93b08b84cc8a1a2d15bad6e68ed14e8f413fba6ff5004f62c1c18",
+    "dingtalk-calendar": "c844217f159137bee05fa0d33499d67164fe2474960a6fddef331b0eb5882e00",
+    "dingtalk-chat": "d08fa067b0a393aad93a8625934c8725c5972b248f8b068ad3f5465815d7cf4c",
+    "dingtalk-contact": "a576263052d26dd51679791afe949a6a326af950ed73a7dded64843276e27f9d",
+    "dingtalk-doc": "20c4ca5ad8db0f818f661be8fa2c5aba9be61d725edd66dc3e7fdc5b1105ef7f",
+    "dingtalk-drive": "3ce2acb2feb0f8af7a3771143fa3ebbe9abc692806a141386721e14725643987",
+    "dingtalk-event": "33ce675072d13d8112db56c2fdc2f0f5805e794c4e69ee958cbcbf6a5e2efdff",
+    "dingtalk-mail": "95ba89a1ec30b19836d56205c0be291b20c888e96bd6a5da47474a450f4703dc",
+    "dingtalk-minutes": "fd88b0d6fd9a714ae47b6543e8f0fce463f567181a32d4d15031de475fdcc444",
+    "dingtalk-misc": "f4bc0145153ff0a619e3581f6553681e5b6650023ae77546caef8da6204a1d56",
+    "dingtalk-shared": "e02785a4ac9fab3e464d69a5d9b3ab8425bdd3e840a4a0f82542cd80b05e3e76",
+    "dingtalk-tag": "e1bcaf72321622425f007d0b66c6b3978528bf653f7b3e52dc929d8475940c91",
+    "dingtalk-todo": "82a8d825933faa3ccc658630bc2cc8d89049dc7fe66170ca5222dadd51736cf3",
+    "dingtalk-wiki": "31634d00c211acbd52b7aec3a2cfb9e7594f2f8adc8fbfb101e6d4f1f1ea44aa"
+  },
+  "archive": {
+    "ask-matt": "9f878b93eb5bb11bbcf21ee8d3a5265e696603048206258b90957eade284edef",
+    "edit-article": "dad49276e38d00394f9138335427a6c9ffb902bf47b6274e6a503db7f60db1c4",
+    "git-guardrails-claude-code": "b41c6721edc9d0e3f6882cb3da5c19b182208fe5f60a7a88427aca37c7ef3de3",
+    "loop-me": "021701d00e19d68fa68a9eef84432e970f49bc7e4b22c18a467a9b690f9bcee6",
+    "migrate-to-shoehorn": "6805c1000ce22972c7775c04ea1e934a60f15bc8c460c077cc4e2b42698a55f3",
+    "scaffold-exercises": "5859b310a5fa1e57ea6ca2dc1fc196b02e101b7f3f9a95cfc529846ba37711af",
+    "setup-pre-commit": "1f290ca0c6e90b825add746a5a9a9e5de594fb99a3901433ce76bddb29c8417b",
+    "teach": "79b8adf64da4b78d92e9dd43ffd99d6639a0c9583e77088bf09c6089e0e5edeb",
+    "wayfinder": "8fbc4dfaed2d168ececb9a27773c813316e0854ecd8d78c4df9e445ebb8508ef",
+    "wizard": "ca3d6a0eb7970240e19b6e702b3b9fffff4b4ae4a018b2cbf2ed2ec3c1846cd2",
+    "writing-beats": "cdcc3a4bfc4c9326e1c150b06d74eae6019aec0501cf3c7c3552c8b776b41c7c",
+    "writing-fragments": "8414b1b6a9a5984b6dc8d8d8a30f2d5663178b174fd5b9ce18934adafccc2945",
+    "writing-great-skills": "a87cdb5b98020493c61088687d1239bb649f1471ca00fa3c6d003c0bb5d6ac9d",
+    "writing-shape": "3f2cd1625b26cb1a0f2e1c71cddb0a3012b3559cddfbc2c8fb9bc8e441a25815"
+  }
+}
